@@ -1,0 +1,41 @@
+faq_id,category,question,answer
+F01,billing,Why was I charged twice for one recharge?,"Duplicate deductions are usually reversed automatically within 5 to 7 working days. If the money is not back by then, raise a refund request in the NovaTel app under Help > Payments with your transaction ID."
+F02,billing,How do I download my postpaid bill?,"Open the NovaTel app, go to Bills, choose the month and tap Download PDF. Your bill is also emailed to you on the 3rd of every month."
+F03,billing,What does error E-402 mean during payment?,E-402 means your bank declined the payment. Check your card limit or try UPI instead. No money is deducted when you see E-402.
+F04,billing,Why is my postpaid bill higher than my plan amount?,"Extra charges come from usage beyond your plan limits, international roaming, premium SMS or value-added services. Check the itemised bill in the app to see each charge."
+F05,billing,How do I set up auto-pay for my postpaid bill?,In the app go to Bills > Auto-pay and choose UPI AutoPay or a card. The amount is collected automatically on the due date.
+F06,billing,How can I stop value-added service charges like caller tunes?,Send STOP to 155223 or deactivate the service in the app under Services > Active subscriptions. Charges for services you did not request are refunded within 24 hours.
+F07,network,What should I do if there is no network signal?,"Restart your phone, switch airplane mode on and off, and make sure network mode is set to automatic. If the problem continues in one area, report a coverage issue in the app with your location."
+F08,network,Why is my mobile data speed slow?,"Speeds can drop in crowded areas or after your daily high-speed data is used up, when speed reduces to 64 kbps. Check your balance, switch to 5G if available, or reset network settings."
+F09,network,How do I enable 5G on my phone?,You need a 5G phone and 5G coverage. Go to Settings > Mobile network > Preferred network type and select 5G. 5G has no extra charge on plan NV299 and above.
+F10,network,Why do my calls keep dropping?,"Weak indoor signal is the most common cause. Turn on Wi-Fi calling, update your phone software, and report the area in the app if drops continue."
+F11,network,How do I turn on Wi-Fi calling?,Go to Settings > Mobile network > Wi-Fi calling and switch it on. Wi-Fi calling is free and works on any Wi-Fi connection.
+F12,network,How do I set up internet APN settings?,APN settings are usually configured automatically. To set them manually go to Settings > Mobile network > Access Point Names and add APN nova.net.
+F13,roaming,How do I activate international roaming?,"Open the app, go to Services > Roaming and switch it on. Prepaid users need an active roaming pack; postpaid users need the security deposit to be cleared."
+F14,roaming,What international roaming packs are available?,"Packs start at Rs 649 per day for the UAE. A Rs 2,999 pack covers 10 days in over 30 countries with calls and data. See the full list in the app."
+F15,roaming,Will I be charged for incoming calls while abroad?,Incoming calls are free with a roaming pack. Without a pack they are charged per minute at the rate for that country.
+F16,roaming,Does my plan work in other Indian states?,"Yes. National roaming is free on all plans, and calls, data and SMS work the same as in your home state."
+F17,sim,How do I port my number to NovaTel (MNP)?,SMS PORT followed by your number to 1900 to get a UPC code. Then visit a NovaTel store or order a SIM online with the UPC and ID proof. Porting completes in 3 working days.
+F18,sim,How do I get an eSIM?,"On a supported phone open the app, go to SIM > Convert to eSIM and scan the QR code. Your physical SIM stops working once the eSIM is active."
+F19,sim,My SIM is lost or stolen. What should I do?,Block it immediately by calling 198 or in the app under SIM > Block. Get a replacement SIM with the same number at any store with your ID proof.
+F20,sim,How do I get a replacement or duplicate SIM?,Visit a NovaTel store with your original ID proof. The fee is Rs 25 and the new SIM is activated within 4 hours.
+F21,sim,Why does my phone show SIM not registered or invalid SIM?,"Restart the phone and reinsert the SIM. A new SIM can take up to 4 hours to activate, and pending KYC can also block service."
+F22,sim,How do I complete KYC for my SIM?,Complete Aadhaar-based e-KYC at a store or video KYC in the app. KYC must be completed within 7 days of buying the SIM.
+F23,plans,What are the benefits of plan NV599?,"NV599 gives 84 days validity, 2 GB data per day, unlimited calls, 100 SMS per day, unlimited 5G data and one OTT app subscription."
+F24,plans,How do I check my data balance?,"Dial *121#, check the home screen of the NovaTel app, or SMS BAL to 199."
+F25,plans,How do I buy an extra data add-on pack?,In the app go to Recharge > Data add-ons. Rs 19 gives 1 GB for one day and Rs 58 gives 3 GB for your plan validity.
+F26,plans,How do I recharge my prepaid number?,"Recharge through the NovaTel app, website, any UPI app or a retailer. The recharge is credited within 2 minutes."
+F27,plans,Can I change my prepaid plan in the middle of the validity?,"Your new plan is queued and starts after the current one ends. You can choose Activate now to replace it immediately, but remaining benefits are lost."
+F28,plans,What happens when my plan validity ends?,"Outgoing services stop. Incoming calls continue for 7 days, after which the number is suspended until you recharge."
+F29,plans,How do I switch from prepaid to postpaid?,"In the app go to Plans > Move to postpaid. You keep the same number and SIM, and the switch completes within 24 hours after a KYC check."
+F30,plans,What does plan NV199 include?,"NV199 gives 28 days validity, 1 GB data per day, unlimited calls and 100 SMS per day."
+F31,account,How do I stop promotional calls and SMS (DND)?,Send START 0 to 1909 or turn on DND in the app under Settings > DND. It takes effect within 24 hours.
+F32,account,How do I change the name or address on my connection?,A name change needs an ownership transfer at a store. You can update your address in the app by uploading address proof.
+F33,account,How do I transfer ownership of my number?,Both the current and new owner visit a store with ID proof and sign a transfer form. The transfer completes within 48 hours.
+F34,account,How do I reset my NovaTel app password?,On the login screen tap Forgot password and enter the OTP sent to your registered number.
+F35,account,How do I file a complaint or escalate an issue?,"Raise a ticket in the app under Help. If it is not resolved within 7 days, escalate to the appellate authority through the app or by email."
+F36,account,How do I get my PUK code?,A PUK code is needed after three wrong PIN attempts. Find it in the app under SIM > PUK or call 198 from another NovaTel number.
+F37,account,How do I close my NovaTel connection?,"For postpaid, clear your dues and request disconnection at a store. A prepaid number is deactivated after 90 days without a recharge."
+F38,plans,How do I share data with family members?,Family postpaid plan NV999 lets you add up to 3 members who share 150 GB. Add members in the app under Family > Add member.
+F39,billing,How do I get a refund for a failed recharge?,"If a recharge fails but money is deducted, the amount is refunded automatically to the source account within 3 to 5 working days."
+F40,account,How do I check my call and data usage history?,In the app go to Usage and choose a period. Postpaid users can also see usage in the itemised bill.

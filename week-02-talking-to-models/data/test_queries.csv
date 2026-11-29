@@ -1,0 +1,81 @@
+query,faq_id,style
+money got deducted two times for a single recharge,F01,paraphrase
+double charge recharge,F01,keyword
+where can I get last month's postpaid invoice as a pdf,F02,paraphrase
+bill download kaise karu,F02,hinglish
+payment failing with E-402,F03,code
+bank keeps rejecting my payment in the app,F03,paraphrase
+my monthly invoice is way more than what I signed up for,F04,paraphrase
+bill zyada kyun aaya is mahine,F04,hinglish
+I want the bill to be paid automatically every month,F05,paraphrase
+setup autopay upi,F05,keyword
+some caller tune service is eating my balance and I never asked for it,F06,paraphrase
+deactivate VAS 155223,F06,code
+my phone shows no bars at home,F07,paraphrase
+no signal network problem,F07,keyword
+internet is crawling since afternoon,F08,paraphrase
+net bahut slow chal raha hai,F08,hinglish
+how do I get the faster next-gen network on my handset,F09,paraphrase
+5G kaise on kare,F09,hinglish
+conversation gets cut in the middle of every call,F10,paraphrase
+call drop issue,F10,keyword
+can I make calls using my home broadband when signal is weak,F11,paraphrase
+wifi calling enable,F11,keyword
+"mobile internet not working after changing phone, need access point name",F12,paraphrase
+APN nova.net settings,F12,code
+"travelling to London next week, how do I make my number work there",F13,paraphrase
+international roaming activate,F13,keyword
+cheapest pack for a Dubai trip,F14,paraphrase
+bahar jaane ke liye pack konsa hai,F14,hinglish
+will someone calling me cost money when I am in Singapore,F15,paraphrase
+incoming call abroad charges,F15,keyword
+"moving from Delhi to Bangalore, will my plan still work",F16,paraphrase
+dusre state me extra charge lagega kya,F16,hinglish
+switching from my old operator but keeping the same number,F17,paraphrase
+how to get UPC code for MNP,F17,code
+I want a digital SIM instead of the plastic one,F18,paraphrase
+esim convert,F18,keyword
+"someone stole my phone, how do I stop the SIM being misused",F19,paraphrase
+sim kho gaya kya karu,F19,hinglish
+"my SIM card is damaged, need a new one with the same number",F20,paraphrase
+duplicate sim fee,F20,keyword
+phone keeps saying invalid SIM after I put in the new card,F21,paraphrase
+sim not registered error,F21,keyword
+"they say my verification with Aadhaar is pending, how do I finish it",F22,paraphrase
+video kyc in app,F22,keyword
+what do I get with the 599 plan,F23,paraphrase
+NV599 kya kya milta hai,F23,code
+how much internet is left on my number,F24,paraphrase
+data balance kaise check kare,F24,hinglish
+"my daily data finished, I need a little more today",F25,paraphrase
+data add-on pack price,F25,keyword
+how can I top up my prepaid account,F26,paraphrase
+prepaid recharge online,F26,keyword
+I want to move to a bigger plan before my current one expires,F27,paraphrase
+plan beech me change ho sakta hai kya,F27,hinglish
+what happens if I forget to renew my pack,F28,paraphrase
+validity khatam hone ke baad kya hoga,F28,hinglish
+I'd like a monthly bill instead of recharging,F29,paraphrase
+convert prepaid to postpaid,F29,keyword
+benefits of the 199 rupee pack,F30,paraphrase
+NV199 details,F30,code
+"too many marketing calls from loan companies, make them stop",F31,paraphrase
+activate DND,F31,keyword
+I moved house and need to update where I live on the account,F32,paraphrase
+name change on connection,F32,keyword
+my father wants to give his number to me permanently,F33,paraphrase
+ownership transfer number,F33,keyword
+"locked out of the NovaTel app, forgot my login",F34,paraphrase
+reset app password otp,F34,keyword
+"nobody fixed my problem in a week, who do I go to now",F35,paraphrase
+complaint escalation,F35,keyword
+entered wrong pin three times and phone is asking for some unlock key,F36,paraphrase
+PUK code,F36,code
+I want to permanently shut down my mobile number,F37,paraphrase
+connection band karna hai,F37,hinglish
+can my wife and kids use data from my plan,F38,paraphrase
+family plan NV999 add member,F38,code
+recharge didn't go through but the amount left my bank,F39,paraphrase
+failed recharge refund,F39,keyword
+show me how many minutes I used last month,F40,paraphrase
+usage history check,F40,keyword

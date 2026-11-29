@@ -8,12 +8,14 @@ Each issue is a single HTML file. Open it in any browser.
 
 - **On your computer:** download the repo (green **Code** button → **Download ZIP**), unzip it, and double-click `week-XX-.../NextToken_WeekXX.html`.
 - **Online:** [Week 01 · How machines learned to write](https://waveds.github.io/next-token-weekly/week-01-foundations/NextToken_Week01.html)
+- **Online:** [Week 02 · Talking to models](https://waveds.github.io/next-token-weekly/week-02-talking-to-models/NextToken_Week02.html)
 
 ## Issues
 
 | Week | Date | Issue | Project |
 |---|---|---|---|
 | [01](week-01-foundations/) | 30 Nov 2026 | [How machines learned to write](https://waveds.github.io/next-token-weekly/week-01-foundations/NextToken_Week01.html) | ReviewLens: GenAI feedback analyser |
+| [02](week-02-talking-to-models/) | 7 Dec 2026 | [Talking to models](https://waveds.github.io/next-token-weekly/week-02-talking-to-models/NextToken_Week02.html) | AskTel: semantic FAQ search for a telecom |
 
 New issues are added here each week. The full 8-week schedule is in [PROGRAM_PLAN.md](PROGRAM_PLAN.md).
 
@@ -26,12 +28,17 @@ next-token-weekly/
 ├── requirements.txt           ← Python packages for all projects
 ├── .env.example               ← template for your API keys (copy to .env)
 ├── .gitignore                 ← keeps .env and other private files out of GitHub
-└── week-01-foundations/
-    ├── NextToken_Week01.html  ← the newsletter issue
-    ├── ReviewLens_Week1.ipynb ← the project notebook
-    ├── README.md              ← how to run this week's project
-    └── data/
-        └── sample_reviews.csv ← 120 labelled sample reviews
+├── week-01-foundations/
+│   ├── NextToken_Week01.html  ← the newsletter issue
+│   ├── ReviewLens_Week1.ipynb ← the project notebook
+│   ├── README.md              ← how to run this week's project
+│   └── data/
+│       └── sample_reviews.csv ← 120 labelled sample reviews
+└── week-02-talking-to-models/
+    ├── NextToken_Week02.html  ← the newsletter issue
+    ├── AskTel_Week2.ipynb     ← the project notebook
+    ├── README.md
+    └── data/                  ← faqs.csv, test_queries.csv
 ```
 
 ## Setting up the projects (once)
