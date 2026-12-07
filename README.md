@@ -9,6 +9,7 @@ Each issue is a single HTML file. Open it in any browser.
 - **On your computer:** download the repo (green **Code** button → **Download ZIP**), unzip it, and double-click `week-XX-.../NextToken_WeekXX.html`.
 - **Online:** [Week 01 · How machines learned to write](https://waveds.github.io/next-token-weekly/week-01-foundations/NextToken_Week01.html)
 - **Online:** [Week 02 · Talking to models](https://waveds.github.io/next-token-weekly/week-02-talking-to-models/NextToken_Week02.html)
+- **Online:** [Week 03 · Giving models a memory](https://waveds.github.io/next-token-weekly/week-03-rag/NextToken_Week03.html)
 
 ## Issues
 
@@ -16,6 +17,7 @@ Each issue is a single HTML file. Open it in any browser.
 |---|---|---|---|
 | [01](week-01-foundations/) | 30 Nov 2026 | [How machines learned to write](https://waveds.github.io/next-token-weekly/week-01-foundations/NextToken_Week01.html) | ReviewLens: GenAI feedback analyser |
 | [02](week-02-talking-to-models/) | 7 Dec 2026 | [Talking to models](https://waveds.github.io/next-token-weekly/week-02-talking-to-models/NextToken_Week02.html) | AskTel: semantic FAQ search for a telecom |
+| [03](week-03-rag/) | 14 Dec 2026 | [Giving models a memory (RAG)](https://waveds.github.io/next-token-weekly/week-03-rag/NextToken_Week03.html) | PolicyPal: HR policy assistant over a PDF |
 
 New issues are added here each week. The full 8-week schedule is in [PROGRAM_PLAN.md](PROGRAM_PLAN.md).
 
@@ -34,11 +36,16 @@ next-token-weekly/
 │   ├── README.md              ← how to run this week's project
 │   └── data/
 │       └── sample_reviews.csv ← 120 labelled sample reviews
-└── week-02-talking-to-models/
-    ├── NextToken_Week02.html  ← the newsletter issue
-    ├── AskTel_Week2.ipynb     ← the project notebook
+├── week-02-talking-to-models/
+│   ├── NextToken_Week02.html
+│   ├── AskTel_Week2.ipynb
+│   ├── README.md
+│   └── data/                  ← faqs.csv, test_queries.csv
+└── week-03-rag/
+    ├── NextToken_Week03.html
+    ├── PolicyPal_Week3.ipynb
     ├── README.md
-    └── data/                  ← faqs.csv, test_queries.csv
+    └── data/                  ← aranya_employee_handbook.pdf, eval_questions.csv
 ```
 
 ## Setting up the projects (once)

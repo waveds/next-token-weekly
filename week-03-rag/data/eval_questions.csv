@@ -1,0 +1,31 @@
+qid,question,expected_answer,key_facts,source_section,answerable
+Q01,How many days of earned leave can I carry forward to next year?,Up to 15 days; anything above lapses on 31 March.,15,4.2,1
+Q02,When does earned leave above the carry-forward limit lapse?,On 31 March of the following year.,31 march,4.2,1
+Q03,How much earned leave do I get each month?,1.5 days per month (18 days a year).,1.5,4.1,1
+Q04,How many sick days do I get in a year?,12 days of paid sick leave a year.,12,4.3,1
+Q05,When do I need a medical certificate for sick leave?,For more than 2 consecutive days of sick leave.,2,4.3,1
+Q06,How long is maternity leave?,26 weeks of paid maternity leave for the first two children.,26 weeks,4.5,1
+Q07,How much paternity leave can a new father take?,"10 working days, within 3 months of the birth or adoption.",10,4.6,1
+Q08,Can I use my earned leave while I'm still on probation?,No. During probation only casual and sick leave can be used; earned leave can be used after confirmation.,confirmation,4.7,1
+Q09,How long is the probation period?,6 months from the date of joining (extendable once by up to 3 months).,6 months,5.1,1
+Q10,What is the notice period after I am confirmed?,60 days.,60,10.1,1
+Q11,What notice do I have to give if I resign during probation?,15 days.,15,10.1,1
+Q12,Is there an allowance to buy a chair or desk for working from home?,"Yes, a one-time home-office setup allowance of Rs 8,000.","8,000",6.2,1
+Q13,Can I claim my home broadband bill?,"Yes, up to Rs 1,000 per month for hybrid employees.","1,000",6.3,1
+Q14,By when do I need to submit my internet bill each month?,By the 5th of the following month.,5th,6.3,1
+Q15,How many days a week do hybrid employees have to come to the office?,At least 3 days a week.,3,6.1,1
+Q16,What is the daily allowance when travelling to Mumbai?,"Rs 2,500 per day in metro cities.","2,500",7.3,1
+Q17,What daily allowance do I get in a non-metro city like Indore?,"Rs 1,800 per day.","1,800",7.3,1
+Q18,How soon after a trip must I file my expense claim?,Within 30 days of the end of the trip.,30 days,7.4,1
+Q19,Can I fly for a business trip from Pune to Delhi?,"Yes, economy class air for domestic journeys over 500 km.",economy,7.2,1
+Q20,Am I allowed to paste client data into ChatGPT?,No. Client and confidential data must not go into public AI tools; use only IT-approved AI tools.,approved,8.3,1
+Q21,My laptop was stolen. How quickly must I report it?,"Within 24 hours, to security@aranya.example.",24 hours,8.4,1
+Q22,What is the maximum value of a gift I can accept from a vendor?,"Up to Rs 2,000; anything more must be declared.","2,000",9.3,1
+Q23,Is there a deadline for filing a POSH complaint?,"Within 3 months of the incident, in writing to the Internal Committee.",3 months,9.2,1
+Q24,How many public holidays do we get?,12 fixed public holidays and 2 optional holidays a year.,12;2,3.1,1
+Q25,How long does the full and final settlement take after I leave?,Within 45 days of the last working day.,45,10.2,1
+Q26,Can I bring my dog to the office?,Not covered by the handbook.,,,0
+Q27,Does the company reimburse gym membership?,Not covered by the handbook.,,,0
+Q28,Do employees get stock options (ESOPs)?,Not covered by the handbook.,,,0
+Q29,How much is the Diwali bonus this year?,Not covered by the handbook.,,,0
+Q30,Is there free parking at the Pune office?,Not covered by the handbook.,,,0
